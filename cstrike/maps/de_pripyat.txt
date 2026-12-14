@@ -1,0 +1,22 @@
+Pripyat - Bomb/Defuse
+
+by -SpawN- (Polikarpov Anton)
+
+http://cs-mapper.clan.su present map update bump mapping.
+
+Counter-Terrorists: Prevent Terrorists
+from bombing the bombplace A or B.
+Team members must defuse any bombs 
+that threaten targeted areas.
+
+Terrorists: The Terrorist carrying the
+C4 must destroy one of the bombplaces.
+
+Other notes: There are 2 bombplaces on the map .
+
+
+
+(Press FIRE to continue)
+
+
+
