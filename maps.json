@@ -1,0 +1,322 @@
+{
+  "maps": {
+    "aim_map": {
+      "mode": "classic",
+      "authors": "Filip \"tntman\" Orrby, Johan \"w00d\" Bjarnle",
+      "source": "https://gamebanana.com/mods/82314",
+      "graph": "[POD]Tassadarmaster",
+      "files": [
+        "maps/aim_map.bsp"
+      ]
+    },
+    "awp_india": {
+      "mode": "classic",
+      "authors": "unknown",
+      "source": "https://varq.net/en/maps/counter-strike-1.6/awp_india",
+      "graph": "$_Vladislav",
+      "files": [
+        "maps/awp_india.bsp"
+      ]
+    },
+    "cs_mansion": {
+      "mode": "classic",
+      "authors": "unknown",
+      "source": "https://varq.net/en/maps/counter-strike-1.6/cs_mansion",
+      "graph": "$_Vladislav",
+      "files": [
+        "maps/cs_mansion.bsp"
+      ]
+    },
+    "cs_rio": {
+      "mode": "classic",
+      "authors": "Mataleone, Joca Crocodilo",
+      "source": "https://gamebanana.com/mods/92362",
+      "graph": "Bot_Guy_updated_by_BK",
+      "files": [
+        "gfx/env/riobk.tga",
+        "gfx/env/riodn.tga",
+        "gfx/env/rioft.tga",
+        "gfx/env/riolf.tga",
+        "gfx/env/riort.tga",
+        "gfx/env/rioup.tga",
+        "maps/cs_rio.bsp",
+        "maps/cs_rio.res",
+        "maps/cs_rio.txt",
+        "overviews/cs_rio.bmp",
+        "overviews/cs_rio.txt",
+        "sound/ambience/bezerra.wav",
+        "sound/ambience/cv.wav",
+        "sound/ambience/novela.wav",
+        "sound/ambience/rua1.wav",
+        "sound/ambience/rua3.wav",
+        "sound/misc/apito.wav",
+        "sound/misc/apito2.wav"
+      ]
+    },
+    "cs_swetofor": {
+      "mode": "classic",
+      "authors": "Freimaurer; original by ??RIDDLER??; textures by Brute, Blupish",
+      "source": "https://gamebanana.com/mods/92486",
+      "graph": null,
+      "files": [
+        "maps/cs_swetofor.bsp",
+        "maps/cs_swetofor.txt",
+        "overviews/cs_swetofor.bmp",
+        "overviews/cs_swetofor.txt"
+      ]
+    },
+    "de_alexandra": {
+      "mode": "classic",
+      "authors": "Serialmapper",
+      "source": "https://gamebanana.com/mods/83026",
+      "graph": "EatingPizza",
+      "files": [
+        "maps/de_alexandra.bsp",
+        "maps/de_alexandra.txt",
+        "models/palmierupulii.mdl",
+        "sound/ambience/crickets1.wav",
+        "sound/ambience/dustmusic1.wav",
+        "sound/ambience/dustmusic3.wav",
+        "sound/ambience/wind_outdoors_1.wav"
+      ]
+    },
+    "de_alps": {
+      "mode": "classic",
+      "authors": "Gimli",
+      "source": "https://gamebanana.com/mods/83034",
+      "graph": ">BKA< T Wrecks",
+      "files": [
+        "de_alps.wad",
+        "gfx/env/mad_snow3_bk.tga",
+        "gfx/env/mad_snow3_dn.tga",
+        "gfx/env/mad_snow3_ft.tga",
+        "gfx/env/mad_snow3_lf.tga",
+        "gfx/env/mad_snow3_rt.tga",
+        "gfx/env/mad_snow3_up.tga",
+        "maps/de_alps.bsp",
+        "maps/de_alps.res",
+        "maps/de_alps.txt",
+        "models/de_alps/mad_sgrass1.mdl",
+        "models/de_alps/mad_tree1.mdl",
+        "models/de_alps/mad_tree2.mdl",
+        "models/de_alps/mad_tree3.mdl",
+        "models/de_alps/mad_tree4.mdl",
+        "overviews/de_alps.bmp",
+        "overviews/de_alps.txt",
+        "sound/de_alps/all_ambience1.wav",
+        "sound/de_alps/all_bell.wav",
+        "sound/de_alps/all_bird1.wav",
+        "sound/de_alps/all_bird2.wav",
+        "sound/de_alps/all_cat1.wav",
+        "sound/de_alps/all_crow1.wav",
+        "sound/de_alps/all_crow2.wav",
+        "sound/de_alps/all_wind1.wav",
+        "sound/de_alps/all_wind2.wav",
+        "sound/de_alps/all_wolf1.wav",
+        "sound/de_alps/lo_cave1.wav",
+        "sound/de_alps/lo_cavedrips.wav",
+        "sound/de_alps/lo_chimes.wav",
+        "sound/de_alps/lo_organ_loop.wav",
+        "sound/de_alps/lo_water1.wav",
+        "sprites/de_alps/colflare.spr",
+        "sprites/de_alps/rauchsprite1.spr"
+      ]
+    },
+    "de_ancient": {
+      "mode": "classic",
+      "authors": "AKA_Perndog",
+      "source": "https://gamebanana.com/mods/83051",
+      "graph": "eRgUn!",
+      "files": [
+        "maps/de_ancient.bsp",
+        "maps/de_ancient.res",
+        "maps/de_ancient.txt",
+        "overviews/de_ancient.tga",
+        "overviews/de_ancient.txt",
+        "sound/ambience/gl.wav"
+      ]
+    },
+    "de_aztec_go": {
+      "mode": "classic",
+      "authors": "Xno_kun, after Valve's de_aztec",
+      "source": "https://gamebanana.com/mods/447515",
+      "graph": "Mysticpawn",
+      "files": [
+        "maps/de_aztec_go.bsp"
+      ]
+    },
+    "de_cpl_fire": {
+      "mode": "classic",
+      "authors": "Chris Auty",
+      "source": "https://gamebanana.com/mods/83489",
+      "graph": "official waypoint file",
+      "files": [
+        "maps/de_cpl_fire.bsp",
+        "maps/de_cpl_fire.txt",
+        "overviews/de_cpl_fire.bmp",
+        "overviews/de_cpl_fire.txt"
+      ]
+    },
+    "de_cpl_mill": {
+      "mode": "classic",
+      "authors": "unknown",
+      "source": "https://gamebanana.com/mods/83491",
+      "graph": "ThE_MarD",
+      "files": [
+        "maps/de_cpl_mill.bsp"
+      ]
+    },
+    "de_dust2_extra": {
+      "mode": "classic",
+      "authors": "pesim1st",
+      "source": "https://gamebanana.com/mods/524963",
+      "graph": null,
+      "files": [
+        "maps/de_dust2_extra.bsp"
+      ]
+    },
+    "de_dust2_xmas": {
+      "mode": "classic",
+      "authors": "xPaw",
+      "source": "https://gamebanana.com/mods/83799",
+      "graph": "ANTICHRISTUS REX",
+      "files": [
+        "gfx/env/arcnbk.tga",
+        "gfx/env/arcndn.tga",
+        "gfx/env/arcnft.tga",
+        "gfx/env/arcnlf.tga",
+        "gfx/env/arcnrt.tga",
+        "gfx/env/arcnup.tga",
+        "maps/de_dust2_xmas.bsp",
+        "maps/de_dust2_xmas.res",
+        "models/xmasblock/lekstok.mdl",
+        "models/xmasblock/sneeuwman.mdl",
+        "models/xmasblock/snow_tree.mdl",
+        "models/xmasblock/traineau_2.mdl",
+        "sound/xmasblock/coolwind2.wav"
+      ]
+    },
+    "de_mirage": {
+      "mode": "classic",
+      "authors": "BubkeZ",
+      "source": "https://gamebanana.com/mods/84487",
+      "graph": "fixes by validslav   overitab",
+      "files": [
+        "maps/de_mirage.bsp",
+        "maps/de_mirage.res",
+        "maps/de_mirage.txt",
+        "overviews/de_mirage.bmp",
+        "overviews/de_mirage.txt"
+      ]
+    },
+    "de_westwood": {
+      "mode": "classic",
+      "authors": "Cc_NIPPER",
+      "source": "https://gamebanana.com/mods/85382",
+      "graph": "Overitab",
+      "files": [
+        "maps/de_westwood.bsp",
+        "maps/de_westwood.txt",
+        "overviews/de_westwood.bmp",
+        "overviews/de_westwood.txt",
+        "sound/nm_goodbadugly.wav"
+      ]
+    },
+    "fy_iceworld": {
+      "mode": "classic",
+      "authors": "Fantasy",
+      "source": "https://gamebanana.com/mods/86288",
+      "graph": "Overitab",
+      "files": [
+        "de_vegas.wad",
+        "maps/fy_iceworld.bsp",
+        "maps/fy_iceworld.txt"
+      ]
+    },
+    "fy_pool_day": {
+      "mode": "classic",
+      "authors": "Squall",
+      "source": "https://gamebanana.com/mods/86562",
+      "graph": "Overitab",
+      "files": [
+        "maps/fy_pool_day.bsp",
+        "maps/fy_pool_day.res",
+        "maps/fy_pool_day.txt",
+        "sound/ambience/sprayer.wav"
+      ]
+    },
+    "gg_adrenalin": {
+      "mode": "gungame",
+      "authors": "unknown",
+      "source": "https://gamebanana.com/mods/96095",
+      "graph": "Sannech",
+      "files": [
+        "maps/gg_adrenalin.bsp"
+      ]
+    },
+    "gg_bikini": {
+      "mode": "gungame",
+      "authors": "unknown; edited by Blackcock",
+      "source": "https://gamebanana.com/mods/96136",
+      "graph": "Blackcock",
+      "files": [
+        "maps/gg_bikini.bsp"
+      ]
+    },
+    "zm_dust2": {
+      "mode": "zombie",
+      "authors": "Blok-13",
+      "source": "https://gamebanana.com/mods/88241",
+      "graph": "EfeDursun125",
+      "files": [
+        "firearms.wad",
+        "foz_prefab.wad",
+        "gaz24.wad",
+        "gfx/env/sky_wasteland02bk.tga",
+        "gfx/env/sky_wasteland02dn.tga",
+        "gfx/env/sky_wasteland02ft.tga",
+        "gfx/env/sky_wasteland02lf.tga",
+        "gfx/env/sky_wasteland02rt.tga",
+        "gfx/env/sky_wasteland02up.tga",
+        "kamaz_c.wad",
+        "mad_spain.wad",
+        "mad_spain_addon.wad",
+        "maps/zm_dust2.bsp",
+        "maps/zm_dust2.res",
+        "maps/zm_dust2.txt",
+        "overviews/zm_dust2.tga",
+        "overviews/zm_dust2.txt",
+        "ps_warlords.wad"
+      ]
+    },
+    "zm_gorod_new": {
+      "mode": "zombie",
+      "authors": "unknown",
+      "source": "https://varq.net/en/maps/counter-strike-1.6/zm_gorod_new",
+      "graph": "CCCP",
+      "files": [
+        "maps/zm_gorod_new.bsp",
+        "maps/zm_gorod_new.res",
+        "maps/zm_gorod_new.txt",
+        "models/zm_gorod_new/acunits01.mdl",
+        "models/zm_gorod_new/bulb.mdl",
+        "models/zm_gorod_new/by_barrels_pallet.mdl",
+        "models/zm_gorod_new/cone_clean.mdl",
+        "models/zm_gorod_new/garbagecomposite002a.mdl",
+        "models/zm_gorod_new/pkgsgn02.mdl",
+        "models/zm_gorod_new/pkgsgns01.mdl",
+        "models/zm_gorod_new/stop_sign.mdl",
+        "models/zm_gorod_new/truck_old.mdl",
+        "models/zm_gorod_new/woodcrate.mdl",
+        "overviews/zm_gorod_new.bmp",
+        "overviews/zm_gorod_new.txt",
+        "sound/zm_gorod_new/car.wav",
+        "sound/zm_gorod_new/dog_1.wav",
+        "sound/zm_gorod_new/engine_room.wav",
+        "sound/zm_gorod_new/hole_wind.wav",
+        "sound/zm_gorod_new/tone_quiet.wav",
+        "sound/zm_gorod_new/town_zombie.wav"
+      ]
+    }
+  }
+}

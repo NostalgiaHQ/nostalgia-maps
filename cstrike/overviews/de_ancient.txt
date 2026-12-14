@@ -1,0 +1,14 @@
+//overview description file for de_ancient.bsp
+
+global
+{
+	ZOOM	2.36 
+	ORIGIN	264      -855.38  	-32
+	ROTATED 0
+}
+
+layer
+{
+	IMAGE	"overviews/de_ancient.tga"
+	HEIGHT	-273 
+} 

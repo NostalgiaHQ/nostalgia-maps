@@ -1,0 +1,14 @@
+// overview description file for cs_swetofor.bsp
+
+global 
+{
+	ZOOM	4.22
+	ORIGIN	-45	246	-254.5
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_swetofor.bmp"
+	HEIGHT	-500
+}

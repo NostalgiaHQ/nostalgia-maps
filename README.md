@@ -1,0 +1,69 @@
+# Frag16 map pack
+
+Community maps for Counter-Strike 1.6 that [Frag16](https://frag16.com) servers offer beside the maps the game comes
+with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) bot graph for most of them. Frag16's
+desktop apps and its Docker image ship a release of this pack: a server finds the maps in its map lists, its rotation
+and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, and GunGame's `gg_` maps only on
+GunGame servers.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `cstrike/` | The maps and their files (WADs, models, sounds, skies, overviews), laid out as in the game folder |
+| `graphs/` | YaPB's graph of each map that has one, as `<map>.graph` |
+| `maps.json` | Each map's game mode, makers, source, bot graph author and files |
+
+A map's file that the game already has is left out of the pack, so servers and players use the game's own.
+
+## Maps
+
+### Classic, CSDM and War3FT
+
+| Map | Made by | Source | Bot graph by |
+|---|---|---|---|
+| `aim_map` | Filip "tntman" Orrby, Johan "w00d" Bjarnle | [GameBanana](https://gamebanana.com/mods/82314) | `[POD]Tassadarmaster` |
+| `awp_india` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/awp_india) | `$_Vladislav` |
+| `cs_mansion` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/cs_mansion) | `$_Vladislav` |
+| `cs_rio` | Mataleone, Joca Crocodilo | [GameBanana](https://gamebanana.com/mods/92362) | `Bot_Guy_updated_by_BK` |
+| `cs_swetofor` | Freimaurer; original by ??RIDDLER??; textures by Brute, Blupish | [GameBanana](https://gamebanana.com/mods/92486) | YaPB's analyzer, the first time bots play it |
+| `de_alexandra` | Serialmapper | [GameBanana](https://gamebanana.com/mods/83026) | `EatingPizza` |
+| `de_alps` | Gimli | [GameBanana](https://gamebanana.com/mods/83034) | `>BKA< T Wrecks` |
+| `de_ancient` | AKA_Perndog | [GameBanana](https://gamebanana.com/mods/83051) | `eRgUn!` |
+| `de_aztec_go` | Xno_kun, after Valve's de_aztec | [GameBanana](https://gamebanana.com/mods/447515) | `Mysticpawn` |
+| `de_cpl_fire` | Chris Auty | [GameBanana](https://gamebanana.com/mods/83489) | `official waypoint file` |
+| `de_cpl_mill` | unknown | [GameBanana](https://gamebanana.com/mods/83491) | `ThE_MarD` |
+| `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | YaPB's analyzer, the first time bots play it |
+| `de_dust2_xmas` | xPaw | [GameBanana](https://gamebanana.com/mods/83799) | `ANTICHRISTUS REX` |
+| `de_mirage` | BubkeZ | [GameBanana](https://gamebanana.com/mods/84487) | `fixes by validslav overitab` |
+| `de_westwood` | Cc_NIPPER | [GameBanana](https://gamebanana.com/mods/85382) | `Overitab` |
+| `fy_iceworld` | Fantasy | [GameBanana](https://gamebanana.com/mods/86288) | `Overitab` |
+| `fy_pool_day` | Squall | [GameBanana](https://gamebanana.com/mods/86562) | `Overitab` |
+
+### Zombie Plague (shown only on Zombie servers)
+
+| Map | Made by | Source | Bot graph by |
+|---|---|---|---|
+| `zm_dust2` | Blok-13 | [GameBanana](https://gamebanana.com/mods/88241) | `EfeDursun125` |
+| `zm_gorod_new` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/zm_gorod_new) | `CCCP` |
+
+### GunGame (shown only on GunGame servers)
+
+| Map | Made by | Source | Bot graph by |
+|---|---|---|---|
+| `gg_adrenalin` | unknown | [GameBanana](https://gamebanana.com/mods/96095) | `Sannech` |
+| `gg_bikini` | unknown; edited by Blackcock | [GameBanana](https://gamebanana.com/mods/96136) | `Blackcock` |
+
+## Releases
+
+Pushing a `v*` tag builds `frag16-maps-<version>.tar.gz` (`cstrike/`, `graphs/` and `maps.json`) the same way every
+time, and attaches it and its SHA-256 to the tag's release. Frag16 pins a release by that SHA-256.
+
+## Credits and licences
+
+Each map belongs to its makers, named above, and is shared here as they shared it: free to download and play. A maker
+who wants their map out of the pack can open an issue, and it goes in the next release.
+
+The bot graphs come from [YaPB's graph database](https://github.com/yapb/graph), whose graphs are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each graph's author is named above and inside the
+graph. They are unchanged. A map without a graph gets one from YaPB's own analyzer the first time bots play it.

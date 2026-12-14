@@ -1,0 +1,20 @@
+Swetofor - Hostage Rescue
+by Freimaurer
+based on cs_discounter by ??RIDDLER??
+textures by Brute and Blupish
+
+Evil terrorists took hostages at a russian discounter.
+
+Counter-Terrorists: Rescue the hostages. 
+Take out the Terrorists without jeopardizing 
+the hostages. The Terrorists may be camping
+into the store area or into the office.
+
+Terrorists: Prevent Counter-Terrorist
+force from rescuing the hostages. Use
+whatever force needed.
+
+Other Notes: There are 2 hostages in 
+the mission.
+
+(Press FIRE to continue)
