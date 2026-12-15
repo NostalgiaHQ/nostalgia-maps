@@ -37,14 +37,17 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | `de_aztec_go` | Xno_kun, after Valve's de_aztec | [GameBanana](https://gamebanana.com/mods/447515) | `Mysticpawn` |
 | `de_cpl_fire` | Chris Auty | [GameBanana](https://gamebanana.com/mods/83489) | `official waypoint file` |
 | `de_cpl_mill` | unknown | [GameBanana](https://gamebanana.com/mods/83491) | `ThE_MarD` |
+| `de_dust2_2x2` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/de_dust2_2x2) | `$_Vladislav` |
 | `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | YaPB's analyzer, the first time bots play it |
 | `de_dust2_xmas` | xPaw | [GameBanana](https://gamebanana.com/mods/83799) | `ANTICHRISTUS REX` |
 | `de_mirage` | BubkeZ | [GameBanana](https://gamebanana.com/mods/84487) | `fixes by validslav overitab` |
 | `de_overpass` | Tatu Eugen | [smash-cs.ru](https://smash-cs.ru/) | `Mikibenjoj` |
 | `de_pripyat` | -SpawN- (Polikarpov Anton) | [cs-mapper.clan.su](http://cs-mapper.clan.su/) | `Sacripan __@_Y` |
 | `de_westwood` | Cc_NIPPER | [GameBanana](https://gamebanana.com/mods/85382) | `Overitab` |
+| `ffa_mongs` | MaMuS; MON community (2023-2025 edition) | [MON](https://mon.gs) | unknown |
 | `fy_iceworld` | Fantasy | [GameBanana](https://gamebanana.com/mods/86288) | `Overitab` |
 | `fy_pool_day` | Squall | [GameBanana](https://gamebanana.com/mods/86562) | `Overitab` |
+| `fy_snow` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/fy_snow) | `MODRISH` |
 
 ### Zombie Plague (shown only on Zombie servers)
 
@@ -73,6 +76,7 @@ time, and attaches it and its SHA-256 to the tag's release. Frag16 pins a releas
 Each map belongs to its makers, named above, and is shared here as they shared it: free to download and play. A maker
 who wants their map out of the pack can open an issue, and it goes in the next release.
 
-The bot graphs come from [YaPB's graph database](https://github.com/yapb/graph), whose graphs are licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each graph's author is named above and inside the
-graph. They are unchanged. A map without a graph gets one from YaPB's own analyzer the first time bots play it.
+The bot graphs from [YaPB's graph database](https://github.com/yapb/graph) are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); they are unchanged, with authors named above and
+inside the graphs. The `ffa_mongs` graph came with the supplied map archive; its author is unknown. A map without a
+graph gets one from YaPB's own analyzer the first time bots play it.

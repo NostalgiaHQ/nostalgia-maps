@@ -264,6 +264,19 @@
         "maps/de_cpl_mill.bsp"
       ]
     },
+    "de_dust2_2x2": {
+      "mode": "classic",
+      "authors": "unknown",
+      "source": "https://varq.net/en/maps/counter-strike-1.6/de_dust2_2x2",
+      "graph": "$_Vladislav",
+      "files": [
+        "maps/de_dust2_2x2.bsp",
+        "maps/de_dust2_2x2.res",
+        "maps/de_dust2_2x2.txt",
+        "overviews/de_dust2_2x2.bmp",
+        "overviews/de_dust2_2x2.txt"
+      ]
+    },
     "de_dust2_extra": {
       "mode": "classic",
       "authors": "pesim1st",
@@ -415,6 +428,48 @@
         "sound/nm_goodbadugly.wav"
       ]
     },
+    "ffa_mongs": {
+      "mode": "classic",
+      "authors": "MaMuS; 2023-2025 edition by MON community",
+      "source": "https://mon.gs",
+      "graph": "unknown",
+      "files": [
+        "ffa_mongs_v5.wad",
+        "gfx/detail/grama_a_det.tga",
+        "gfx/detail/pedra_det.tga",
+        "gfx/env/mon_sky_bk.tga",
+        "gfx/env/mon_sky_dn.tga",
+        "gfx/env/mon_sky_ft.tga",
+        "gfx/env/mon_sky_lf.tga",
+        "gfx/env/mon_sky_rt.tga",
+        "gfx/env/mon_sky_up.tga",
+        "maps/ffa_mongs.bsp",
+        "maps/ffa_mongs.res",
+        "maps/ffa_mongs.txt",
+        "maps/ffa_mongs_detail.txt",
+        "models/doenerking/Xen_barrel3_1.mdl",
+        "models/doenerking/Xen_barrel4_2.mdl",
+        "models/doenerking/Xen_bush_big.mdl",
+        "models/doenerking/Xen_tree4_3.mdl",
+        "models/doenerking/Xen_tree4_3_mongs.mdl",
+        "models/doenerking/Xen_tree4_mongs.mdl",
+        "models/doenerking/Xen_tree6_3_mongs.mdl",
+        "models/doenerking/Xen_tree6_mongs.mdl",
+        "models/doenerking/cat_mongs.mdl",
+        "models/mon_estrutura.mdl",
+        "models/mon_fakew.mdl",
+        "models/mon_farol.mdl",
+        "models/mon_ponte.mdl",
+        "models/mon_veg2.mdl",
+        "models/tesla_mongs.mdl",
+        "overviews/ffa_mongs.bmp",
+        "overviews/ffa_mongs.txt",
+        "sound/flmgrexp.wav",
+        "sprites/atm_effect.spr",
+        "sprites/sp_agua_h_mongs.spr",
+        "sprites/sp_agua_mongs.spr"
+      ]
+    },
     "fy_iceworld": {
       "mode": "classic",
       "authors": "Fantasy",
@@ -435,7 +490,23 @@
         "maps/fy_pool_day.bsp",
         "maps/fy_pool_day.res",
         "maps/fy_pool_day.txt",
+        "overviews/fy_pool_day.bmp",
+        "overviews/fy_pool_day.txt",
         "sound/ambience/sprayer.wav"
+      ]
+    },
+    "fy_snow": {
+      "mode": "classic",
+      "authors": "unknown",
+      "source": "https://varq.net/en/maps/counter-strike-1.6/fy_snow",
+      "graph": "MODRISH",
+      "files": [
+        "maps/fy_snow.bsp",
+        "maps/fy_snow.res",
+        "maps/fy_snow.txt",
+        "overviews/fy_snow.bmp",
+        "overviews/fy_snow.txt",
+        "sound/de_torn/tk_windStreet.wav"
       ]
     },
     "gg_adrenalin": {
