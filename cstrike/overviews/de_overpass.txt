@@ -1,0 +1,14 @@
+// overview description file for de_overpass.bsp
+
+global
+{
+	ZOOM	1.0
+	ORIGIN	-148	-688.5	0
+	ROTATED	0
+}
+
+layer
+{
+	IMAGE	"overviews/de_overpass.bmp"
+	HEIGHT	0
+}

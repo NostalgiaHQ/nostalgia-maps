@@ -5,7 +5,7 @@ with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) b
 desktop apps and its Docker image ship a release of this pack: a server finds the maps in its map lists, its rotation
 and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, and GunGame's `gg_` maps only on
 GunGame servers. Some maps every server offers also suit a mode, so its servers list them first, after its own maps:
-`de_kievpass` and `de_pripyat` on Zombie servers, `de_dust2_xmas` and `cs_deathmatch` on GunGame servers.
+`de_pripyat` on Zombie servers, `de_dust2_xmas` and `cs_deathmatch` on GunGame servers.
 
 ## Layout
 
@@ -39,8 +39,8 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | `de_cpl_mill` | unknown | [GameBanana](https://gamebanana.com/mods/83491) | `ThE_MarD` |
 | `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | YaPB's analyzer, the first time bots play it |
 | `de_dust2_xmas` | xPaw | [GameBanana](https://gamebanana.com/mods/83799) | `ANTICHRISTUS REX` |
-| `de_kievpass` | unknown | [all-cs.ru](https://all-cs.ru/) | `EatingPizza` |
 | `de_mirage` | BubkeZ | [GameBanana](https://gamebanana.com/mods/84487) | `fixes by validslav overitab` |
+| `de_overpass` | Tatu Eugen | [smash-cs.ru](https://smash-cs.ru/) | `Mikibenjoj` |
 | `de_pripyat` | -SpawN- (Polikarpov Anton) | [cs-mapper.clan.su](http://cs-mapper.clan.su/) | `Sacripan __@_Y` |
 | `de_westwood` | Cc_NIPPER | [GameBanana](https://gamebanana.com/mods/85382) | `Overitab` |
 | `fy_iceworld` | Fantasy | [GameBanana](https://gamebanana.com/mods/86288) | `Overitab` |
@@ -52,6 +52,7 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 |---|---|---|---|
 | `zm_dust2` | Blok-13 | [GameBanana](https://gamebanana.com/mods/88241) | `EfeDursun125` |
 | `zm_gorod_new` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/zm_gorod_new) | `CCCP` |
+| `zm_kievpass` | DimeX | [all-cs.ru](https://all-cs.ru/) | `Mysticpawn` |
 
 ### GunGame (shown only on GunGame servers)
 

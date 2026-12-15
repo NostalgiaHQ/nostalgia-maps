@@ -1,0 +1,14 @@
+// overview description file for zm_kievpass.bsp
+
+global
+{
+	ZOOM	1.0
+	ORIGIN	0.5	123.5	0
+	ROTATED	0
+}
+
+layer
+{
+	IMAGE	"overviews/zm_kievpass.bmp"
+	HEIGHT	0
+}
