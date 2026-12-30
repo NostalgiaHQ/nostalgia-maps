@@ -1,7 +1,7 @@
-# Frag16 map pack
+# Nostalgia map pack
 
-Community maps for Counter-Strike 1.6 that [Frag16](https://frag16.com) servers offer beside the maps the game comes
-with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) bot graph for most of them. Frag16's
+Community maps for Counter-Strike 1.6 that [Nostalgia](https://nostalgia-games-server.download) servers offer beside the maps the game comes
+with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) bot graph for most of them. Nostalgia's
 desktop apps and its Docker image ship a release of this pack: a server finds the maps in its map lists, its rotation
 and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, and GunGame's `gg_` maps only on
 GunGame servers. Some maps every server offers also suit a mode, so its servers list them first, after its own maps:
@@ -66,7 +66,7 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 ## Releases
 
 Pushing a `v*` tag builds `frag16-maps-<version>.tar.gz` (`cstrike/`, `graphs/` and `maps.json`) the same way every
-time, and attaches it and its SHA-256 to the tag's release. Frag16 pins a release by that SHA-256.
+time, and attaches it and its SHA-256 to the tag's release. Nostalgia pins a release by that SHA-256.
 
 ## Credits and licences
 
