@@ -66,7 +66,7 @@
       "mode": "classic",
       "authors": "Freimaurer; original by ??RIDDLER??; textures by Brute, Blupish",
       "source": "https://gamebanana.com/mods/92486",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "maps/cs_swetofor.bsp",
         "maps/cs_swetofor.txt",
@@ -224,7 +224,7 @@
       "mode": "classic",
       "authors": "AKA_Perndog",
       "source": "https://gamebanana.com/mods/83051",
-      "graph": "eRgUn!",
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "maps/de_ancient.bsp",
         "maps/de_ancient.res",
@@ -247,7 +247,7 @@
       "mode": "classic",
       "authors": "Chris Auty",
       "source": "https://gamebanana.com/mods/83489",
-      "graph": "official waypoint file",
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "maps/de_cpl_fire.bsp",
         "maps/de_cpl_fire.txt",
@@ -281,7 +281,7 @@
       "mode": "classic",
       "authors": "pesim1st",
       "source": "https://gamebanana.com/mods/524963",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "maps/de_dust2_extra.bsp"
       ]
@@ -531,7 +531,7 @@
       "mode": "gungame",
       "authors": "bufeon",
       "source": "https://all-cs.ru/",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "maps/gg_dust.bsp"
       ]
@@ -540,7 +540,7 @@
       "mode": "gungame",
       "authors": "unknown",
       "source": "https://download-cs.net/",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "gfx/env/simpsonsbk.tga",
         "gfx/env/simpsonsdn.tga",
