@@ -1,7 +1,7 @@
 # Nostalgia map pack
 
 Community maps for Counter-Strike 1.6 that [Nostalgia](https://nostalgia-games-server.download) servers offer beside the maps the game comes
-with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) bot graph for most of them. Nostalgia's
+with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) bot graph for each. Nostalgia's
 desktop apps and its Docker image ship a release of this pack: a server finds the maps in its map lists, its rotation
 and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, and GunGame's `gg_` maps only on
 GunGame servers. Some maps every server offers also suit a mode, so its servers list them first, after its own maps:
@@ -29,22 +29,25 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | `cs_deathmatch` | unknown | [download-cs.net](https://download-cs.net/) | `SoUlFaThEr` |
 | `cs_mansion` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/cs_mansion) | `$_Vladislav` |
 | `cs_rio` | Mataleone, Joca Crocodilo | [GameBanana](https://gamebanana.com/mods/92362) | `Bot_Guy_updated_by_BK` |
-| `cs_swetofor` | Freimaurer; original by ??RIDDLER??; textures by Brute, Blupish | [GameBanana](https://gamebanana.com/mods/92486) | YaPB's analyzer, the first time bots play it |
+| `cs_swetofor` | Freimaurer; original by ??RIDDLER??; textures by Brute, Blupish | [GameBanana](https://gamebanana.com/mods/92486) | Nostalgia, with YaPB's analyzer |
 | `csgo_mirage` | unknown, after Valve's Mirage | [all-cs.ru](https://all-cs.ru/) | `Владислав` |
 | `de_alexandra` | Serialmapper | [GameBanana](https://gamebanana.com/mods/83026) | `EatingPizza` |
 | `de_alps` | Gimli | [GameBanana](https://gamebanana.com/mods/83034) | `>BKA< T Wrecks` |
-| `de_ancient` | AKA_Perndog | [GameBanana](https://gamebanana.com/mods/83051) | `eRgUn!` |
+| `de_ancient` | AKA_Perndog | [GameBanana](https://gamebanana.com/mods/83051) | Nostalgia, with YaPB's analyzer |
 | `de_aztec_go` | Xno_kun, after Valve's de_aztec | [GameBanana](https://gamebanana.com/mods/447515) | `Mysticpawn` |
-| `de_cpl_fire` | Chris Auty | [GameBanana](https://gamebanana.com/mods/83489) | `official waypoint file` |
+| `de_cpl_fire` | Chris Auty | [GameBanana](https://gamebanana.com/mods/83489) | Nostalgia, with YaPB's analyzer |
 | `de_cpl_mill` | unknown | [GameBanana](https://gamebanana.com/mods/83491) | `ThE_MarD` |
-| `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | YaPB's analyzer, the first time bots play it |
+| `de_dust2_2x2` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/de_dust2_2x2) | `$_Vladislav` |
+| `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | Nostalgia, with YaPB's analyzer |
 | `de_dust2_xmas` | xPaw | [GameBanana](https://gamebanana.com/mods/83799) | `ANTICHRISTUS REX` |
 | `de_mirage` | BubkeZ | [GameBanana](https://gamebanana.com/mods/84487) | `fixes by validslav overitab` |
 | `de_overpass` | Tatu Eugen | [smash-cs.ru](https://smash-cs.ru/) | `Mikibenjoj` |
 | `de_pripyat` | -SpawN- (Polikarpov Anton) | [cs-mapper.clan.su](http://cs-mapper.clan.su/) | `Sacripan __@_Y` |
 | `de_westwood` | Cc_NIPPER | [GameBanana](https://gamebanana.com/mods/85382) | `Overitab` |
+| `ffa_mongs` | MaMuS; MON community (2023-2025 edition) | [MON](https://mon.gs) | unknown |
 | `fy_iceworld` | Fantasy | [GameBanana](https://gamebanana.com/mods/86288) | `Overitab` |
 | `fy_pool_day` | Squall | [GameBanana](https://gamebanana.com/mods/86562) | `Overitab` |
+| `fy_snow` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/fy_snow) | `MODRISH` |
 
 ### Zombie Plague (shown only on Zombie servers)
 
@@ -60,8 +63,8 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 |---|---|---|---|
 | `gg_adrenalin` | unknown | [GameBanana](https://gamebanana.com/mods/96095) | `Sannech` |
 | `gg_bikini` | unknown; edited by Blackcock | [GameBanana](https://gamebanana.com/mods/96136) | `Blackcock` |
-| `gg_dust` | bufeon | [all-cs.ru](https://all-cs.ru/) | YaPB's analyzer, the first time bots play it |
-| `gg_simpsons` | unknown | [download-cs.net](https://download-cs.net/) | YaPB's analyzer, the first time bots play it |
+| `gg_dust` | bufeon | [all-cs.ru](https://all-cs.ru/) | Nostalgia, with YaPB's analyzer |
+| `gg_simpsons` | unknown | [download-cs.net](https://download-cs.net/) | Nostalgia, with YaPB's analyzer |
 
 ## Releases
 
@@ -73,6 +76,7 @@ time, and attaches it and its SHA-256 to the tag's release. Nostalgia pins a rel
 Each map belongs to its makers, named above, and is shared here as they shared it: free to download and play. A maker
 who wants their map out of the pack can open an issue, and it goes in the next release.
 
-The bot graphs come from [YaPB's graph database](https://github.com/yapb/graph), whose graphs are licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each graph's author is named above and inside the
-graph. They are unchanged. A map without a graph gets one from YaPB's own analyzer the first time bots play it.
+The bot graphs from [YaPB's graph database](https://github.com/yapb/graph) are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); they are unchanged, with authors named above and
+inside the graphs. The `ffa_mongs` graph came with the supplied map archive; its author is unknown. The graphs by
+Nostalgia were made with YaPB's analyzer, and links a player's body can't follow were taken out.

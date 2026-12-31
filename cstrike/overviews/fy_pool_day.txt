@@ -1,0 +1,14 @@
+// overview description file for fy_pool_day.bsp
+
+global
+{
+	ZOOM	1.0
+	ORIGIN	-127.5	511	0
+	ROTATED	0
+}
+
+layer
+{
+	IMAGE	"overviews/fy_pool_day.bmp"
+	HEIGHT	0
+}
