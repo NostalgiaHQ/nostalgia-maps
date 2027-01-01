@@ -618,7 +618,7 @@
       "mode": "zombie",
       "authors": "unknown",
       "source": "https://varq.net/en/maps/counter-strike-1.6/zm_gorod_new",
-      "graph": "CCCP",
+      "graph": "CCCP; extended by Nostalgia, with YaPB's analyzer",
       "files": [
         "maps/zm_gorod_new.bsp",
         "maps/zm_gorod_new.res",

@@ -54,7 +54,7 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | Map | Made by | Source | Bot graph by |
 |---|---|---|---|
 | `zm_dust2` | Blok-13 | [GameBanana](https://gamebanana.com/mods/88241) | `EfeDursun125` |
-| `zm_gorod_new` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/zm_gorod_new) | `CCCP` |
+| `zm_gorod_new` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/zm_gorod_new) | `CCCP`; extended by Nostalgia, with YaPB's analyzer |
 | `zm_kievpass` | DimeX | [all-cs.ru](https://all-cs.ru/) | `Mysticpawn` |
 
 ### GunGame (shown only on GunGame servers)
@@ -76,7 +76,9 @@ time, and attaches it and its SHA-256 to the tag's release. Nostalgia pins a rel
 Each map belongs to its makers, named above, and is shared here as they shared it: free to download and play. A maker
 who wants their map out of the pack can open an issue, and it goes in the next release.
 
-The bot graphs from [YaPB's graph database](https://github.com/yapb/graph) are licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); they are unchanged, with authors named above and
-inside the graphs. The `ffa_mongs` graph came with the supplied map archive; its author is unknown. The graphs by
-Nostalgia were made with YaPB's analyzer, and links a player's body can't follow were taken out.
+The bot graphs from [YaPB's graph database](https://github.com/yapb/graph) are licensed under [CC BY-SA
+4.0](https://creativecommons.org/licenses/by-sa/4.0/); they are unchanged, with authors named above and inside the
+graphs, except `zm_gorod_new`'s: Nostalgia changed it. Its ladders and upper floor are `CCCP`'s, the rest was made with
+YaPB's analyzer, and it stays under CC BY-SA 4.0. The `ffa_mongs` graph came with the supplied map archive; its author
+is unknown. The graphs by Nostalgia were made with YaPB's analyzer, and links a player's body can't follow were taken
+out.
