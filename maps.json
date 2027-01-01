@@ -642,6 +642,67 @@
         "sound/zm_gorod_new/tone_quiet.wav",
         "sound/zm_gorod_new/town_zombie.wav"
       ]
+    },
+    "td_dust": {
+      "mode": "td",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/Nostalgia",
+      "graph": null,
+      "files": [
+        "maps/td_dust.bsp"
+      ]
+    },
+    "td_aztec": {
+      "mode": "td",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/Nostalgia",
+      "graph": null,
+      "files": [
+        "maps/td_aztec.bsp"
+      ]
+    },
+    "td_castle": {
+      "mode": "td",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/Nostalgia",
+      "graph": null,
+      "files": [
+        "maps/td_castle.bsp"
+      ]
+    },
+    "td_suburb": {
+      "mode": "td",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/Nostalgia",
+      "graph": null,
+      "files": [
+        "gfx/env/td_toonbk.tga",
+        "gfx/env/td_toondn.tga",
+        "gfx/env/td_toonft.tga",
+        "gfx/env/td_toonlf.tga",
+        "gfx/env/td_toonrt.tga",
+        "gfx/env/td_toonup.tga",
+        "maps/td_suburb.bsp"
+      ]
+    },
+    "td_siauliai": {
+      "mode": "td",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/Nostalgia",
+      "graph": null,
+      "files": [
+        "maps/td_siauliai.bsp",
+        "maps/td_siauliai.txt"
+      ]
+    },
+    "td_xen": {
+      "mode": "td",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/Nostalgia",
+      "graph": null,
+      "files": [
+        "maps/td_xen.bsp"
+      ]
     }
   }
 }

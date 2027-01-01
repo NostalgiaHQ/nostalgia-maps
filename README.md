@@ -1,10 +1,11 @@
 # Nostalgia map pack
 
-Community maps for Counter-Strike 1.6 that [Nostalgia](https://nostalgia-games-server.download) servers offer beside the maps the game comes
-with, with the files each map needs and a [YaPB](https://github.com/yapb/yapb) bot graph for each. Nostalgia's
+Maps for Counter-Strike 1.6 that [Nostalgia](https://nostalgia-games-server.download) servers offer beside the maps the game comes
+with: community maps, with the files each needs and a [YaPB](https://github.com/yapb/yapb) bot graph for each, and
+Nostalgia's own Tower Defence maps. Nostalgia's
 desktop apps and its Docker image ship a release of this pack: a server finds the maps in its map lists, its rotation
-and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, and GunGame's `gg_` maps only on
-GunGame servers. Some maps every server offers also suit a mode, so its servers list them first, after its own maps:
+and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, GunGame's `gg_` maps only on
+GunGame servers, and the `td_` maps only on Tower Defence servers, which play no others. Some maps every server offers also suit a mode, so its servers list them first, after its own maps:
 `de_pripyat` on Zombie servers, `de_dust2_xmas` and `cs_deathmatch` on GunGame servers.
 
 ## Layout
@@ -66,6 +67,19 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | `gg_dust` | bufeon | [all-cs.ru](https://all-cs.ru/) | Nostalgia, with YaPB's analyzer |
 | `gg_simpsons` | unknown | [download-cs.net](https://download-cs.net/) | Nostalgia, with YaPB's analyzer |
 
+### Tower Defence (shown only on Tower Defence servers)
+
+| Map | Made by | The place |
+|---|---|---|
+| `td_dust` | Nostalgia | A desert town |
+| `td_aztec` | Nostalgia | Jungle ruins in the rain |
+| `td_castle` | Nostalgia | A castle's yard |
+| `td_suburb` | Nostalgia | A street of houses and gardens |
+| `td_siauliai` | Nostalgia | The boulevard of Šiauliai, Lithuania |
+| `td_xen` | Nostalgia | A bridge of rock in Half-Life's Borderworld |
+
+Creatures walk a fixed way on them, so they have no bot graphs: Tower Defence has no bots.
+
 ## Releases
 
 Pushing a `v*` tag builds `frag16-maps-<version>.tar.gz` (`cstrike/`, `graphs/` and `maps.json`) the same way every
@@ -75,6 +89,16 @@ time, and attaches it and its SHA-256 to the tag's release. Nostalgia pins a rel
 
 Each map belongs to its makers, named above, and is shared here as they shared it: free to download and play. A maker
 who wants their map out of the pack can open an issue, and it goes in the next release.
+
+The `td_` maps and their `td_toon` sky are Nostalgia's own work, with textures drawn for them. `td_siauliai` also has pieces of
+four photographs of Šiauliai from Wikimedia Commons, straightened, recoloured and made to repeat:
+
+- [Vilniuská ulice v Šiauliai, hodiny](https://commons.wikimedia.org/wiki/File:Vilniusk%C3%A1_ulice_v_%C5%A0iauliai,_hodiny.jpg) by Dezidor, [CC BY
+  2.5](https://creativecommons.org/licenses/by/2.5)
+- [Šiauliai (6) - panoramio](https://commons.wikimedia.org/wiki/File:%C5%A0iauliai_%D0%A8%D0%B0%D1%83%D0%BB%D1%8F%D0%B9_(6)_-_panoramio.jpg) by Aleksandrs
+  Timofejev, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [2010 07 26ŠiauliaiGaidys](https://commons.wikimedia.org/wiki/File:2010_07_26%C5%A0iauliaiGaidys.JPG) and [2010 07
+  26ŠiauliaiNykštukai4](https://commons.wikimedia.org/wiki/File:2010_07_26%C5%A0iauliaiNyk%C5%A1tukai4.JPG) by Lazdynas, public domain
 
 The bot graphs from [YaPB's graph database](https://github.com/yapb/graph) are licensed under [CC BY-SA
 4.0](https://creativecommons.org/licenses/by-sa/4.0/); they are unchanged, with authors named above and inside the
