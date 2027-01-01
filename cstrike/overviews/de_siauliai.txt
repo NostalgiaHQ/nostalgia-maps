@@ -1,0 +1,12 @@
+global
+{
+	ZOOM	1.396
+	ORIGIN	-200	1300	128
+	ROTATED	1
+}
+
+layer
+{
+	IMAGE	"overviews/de_siauliai.bmp"
+	HEIGHT	128
+}

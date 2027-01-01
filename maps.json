@@ -9,6 +9,25 @@
         "maps/aim_map.bsp"
       ]
     },
+    "aim_siauliai": {
+      "mode": "classic",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/nostalgia-maps",
+      "graph": null,
+      "files": [
+        "gfx/env/siau_duskbk.tga",
+        "gfx/env/siau_duskdn.tga",
+        "gfx/env/siau_duskft.tga",
+        "gfx/env/siau_dusklf.tga",
+        "gfx/env/siau_duskrt.tga",
+        "gfx/env/siau_duskup.tga",
+        "maps/aim_siauliai.bsp",
+        "maps/aim_siauliai.res",
+        "maps/aim_siauliai.txt",
+        "overviews/aim_siauliai.bmp",
+        "overviews/aim_siauliai.txt"
+      ]
+    },
     "awp_india": {
       "mode": "classic",
       "authors": "unknown",
@@ -320,6 +339,25 @@
         "overviews/de_mirage.txt"
       ]
     },
+    "de_nostalgia": {
+      "mode": "classic",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/nostalgia-maps",
+      "graph": null,
+      "files": [
+        "gfx/env/nost_evebk.tga",
+        "gfx/env/nost_evedn.tga",
+        "gfx/env/nost_eveft.tga",
+        "gfx/env/nost_evelf.tga",
+        "gfx/env/nost_evert.tga",
+        "gfx/env/nost_eveup.tga",
+        "maps/de_nostalgia.bsp",
+        "maps/de_nostalgia.res",
+        "maps/de_nostalgia.txt",
+        "overviews/de_nostalgia.bmp",
+        "overviews/de_nostalgia.txt"
+      ]
+    },
     "de_overpass": {
       "mode": "classic",
       "authors": "Tatu Eugen",
@@ -413,6 +451,25 @@
         "sprites/pripyat/sp_glow.spr",
         "sprites/pripyat/sp_list_1.spr",
         "sprites/pripyat/sp_list_2.spr"
+      ]
+    },
+    "de_siauliai": {
+      "mode": "classic",
+      "authors": "Nostalgia",
+      "source": "https://github.com/NostalgiaHQ/nostalgia-maps",
+      "graph": null,
+      "files": [
+        "gfx/env/siau_daybk.tga",
+        "gfx/env/siau_daydn.tga",
+        "gfx/env/siau_dayft.tga",
+        "gfx/env/siau_daylf.tga",
+        "gfx/env/siau_dayrt.tga",
+        "gfx/env/siau_dayup.tga",
+        "maps/de_siauliai.bsp",
+        "maps/de_siauliai.res",
+        "maps/de_siauliai.txt",
+        "overviews/de_siauliai.bmp",
+        "overviews/de_siauliai.txt"
       ]
     },
     "de_westwood": {

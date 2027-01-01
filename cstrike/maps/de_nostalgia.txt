@@ -1,0 +1,7 @@
+de_nostalgia - one more round
+
+Terrorists: bomb the market place with the clock tower (A) or the railway shed (B).
+Counter-Terrorists: keep the bomb away from both.
+
+Three ways: the long street to A, the railway yard to B, and the double doors in the middle,
+from where the steps lead to A and the internet cafe leads to B.
