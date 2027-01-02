@@ -177,6 +177,10 @@ def build(m):
     for x, y, z, b in ((-1060, 780, 220, 260), (-1380, 600, 200, 160), (-1720, 785, 110, 120), (-400, 785, 110, 120), (370, 785, 110, 120), (1065, 440, 110, 120), (1520, 865, 110, 120), (900, 900, 200, 200), (-2680, 900, 260, 260), (-800, -470, 110, 130), (-100, -470, 110, 130), (480, -470, 110, 130)): m.point('light', x, y, z, _light=f'255 226 180 {b}')
     # Nobody gets on the roofs; the terrace of the museum stays open
     m.block(-1944, 320, -176, 1240, 400, 1400); m.block(560, 300, 1000, 322, 184, 900)
+    # Nor over the three tall walls of the cathedral's yard. The east one is closed from the ground up where the low wall meets it, as its pillars are steps
+    m.block(300, 3424, 2200, 3440, 190, 1400); m.block(284, 2980, 300, 3440, 190, 1400); m.block(2184, 2516, 2200, 3424, 190, 1400); m.block(2184, 2490, 2200, 2516, 48, 1400)
+    # Nor into the pit behind the garages, from a teammate's shoulders
+    m.block(-2916, 1280, -2900, 1440, 0, 1400)
 
 
 def kiosk(m, x, y, tex):
