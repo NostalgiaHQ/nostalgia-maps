@@ -1,0 +1,7 @@
+# The game's own packs, the compiler and everything that is built
+/bin/
+/build/
+/dl/
+/game/
+/out/
+/tools/

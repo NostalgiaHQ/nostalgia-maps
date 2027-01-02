@@ -1,5 +1,6 @@
 # Game files and graphs are kept byte for byte, and never diffed as text (a map's notes may be in any code page).
 cstrike/** binary
 graphs/** binary
+etmain/** binary
 # Text files keep their bytes too, so the archive is the same on every system.
 * -text
