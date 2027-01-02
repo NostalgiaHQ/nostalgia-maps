@@ -13,7 +13,7 @@
       "mode": "classic",
       "authors": "Nostalgia",
       "source": "https://github.com/NostalgiaHQ/nostalgia-maps",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "gfx/env/siau_duskbk.tga",
         "gfx/env/siau_duskdn.tga",
@@ -343,7 +343,7 @@
       "mode": "classic",
       "authors": "Nostalgia",
       "source": "https://github.com/NostalgiaHQ/nostalgia-maps",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "gfx/env/nost_evebk.tga",
         "gfx/env/nost_evedn.tga",
@@ -457,7 +457,7 @@
       "mode": "classic",
       "authors": "Nostalgia",
       "source": "https://github.com/NostalgiaHQ/nostalgia-maps",
-      "graph": null,
+      "graph": "Nostalgia, with YaPB's analyzer",
       "files": [
         "gfx/env/siau_daybk.tga",
         "gfx/env/siau_daydn.tga",

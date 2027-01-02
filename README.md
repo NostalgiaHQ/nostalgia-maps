@@ -27,7 +27,7 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | Map | Made by | Source | Bot graph by |
 |---|---|---|---|
 | `aim_map` | Filip "tntman" Orrby, Johan "w00d" Bjarnle | [GameBanana](https://gamebanana.com/mods/82314) | `[POD]Tassadarmaster` |
-| `aim_siauliai` | Nostalgia | [sources](sources) | none yet |
+| `aim_siauliai` | Nostalgia | [sources](sources) | Nostalgia, with YaPB's analyzer |
 | `awp_india` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/awp_india) | `$_Vladislav` |
 | `cs_deathmatch` | unknown | [download-cs.net](https://download-cs.net/) | `SoUlFaThEr` |
 | `cs_mansion` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/cs_mansion) | `$_Vladislav` |
@@ -44,10 +44,10 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | Nostalgia, with YaPB's analyzer |
 | `de_dust2_xmas` | xPaw | [GameBanana](https://gamebanana.com/mods/83799) | `ANTICHRISTUS REX` |
 | `de_mirage` | BubkeZ | [GameBanana](https://gamebanana.com/mods/84487) | `fixes by validslav overitab` |
-| `de_nostalgia` | Nostalgia | [sources](sources) | none yet |
+| `de_nostalgia` | Nostalgia | [sources](sources) | Nostalgia, with YaPB's analyzer |
 | `de_overpass` | Tatu Eugen | [smash-cs.ru](https://smash-cs.ru/) | `Mikibenjoj` |
 | `de_pripyat` | -SpawN- (Polikarpov Anton) | [cs-mapper.clan.su](http://cs-mapper.clan.su/) | `Sacripan __@_Y` |
-| `de_siauliai` | Nostalgia | [sources](sources) | none yet |
+| `de_siauliai` | Nostalgia | [sources](sources) | Nostalgia, with YaPB's analyzer |
 | `de_westwood` | Cc_NIPPER | [GameBanana](https://gamebanana.com/mods/85382) | `Overitab` |
 | `ffa_mongs` | MaMuS; MON community (2023-2025 edition) | [MON](https://mon.gs) | unknown |
 | `fy_iceworld` | Fantasy | [GameBanana](https://gamebanana.com/mods/86288) | `Overitab` |
