@@ -1,0 +1,27 @@
+# Attaches the Enemy Territory maps, each with its SHA-256, to the release of an et-v* tag. They are the files in etmain/, as
+# they are. It is never the latest release: that is the Counter-Strike pack's.
+name: Release Enemy Territory maps
+
+on:
+  push:
+    tags: ['et-v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: etmain
+      - name: Write down what the files are
+        working-directory: etmain
+        run: for map in *.pk3; do sha256sum "$map" | tee "$map.sha256"; done
+      - name: Attach them to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --latest=false --title "Enemy Territory maps ${GITHUB_REF_NAME#et-v}" --notes "Nostalgia's maps for Wolfenstein: Enemy Territory. See README.md for the maps, their makers and the terms."
+          gh release upload "$GITHUB_REF_NAME" etmain/* --clobber

@@ -14,7 +14,8 @@ GunGame servers, and the `td_` maps only on Tower Defence servers, which play no
 |---|---|
 | `cstrike/` | The maps and their files (WADs, models, sounds, skies, overviews), laid out as in the game folder |
 | `graphs/` | YaPB's graph of each map that has one, as `<map>.graph` |
-| `sources/` | The code Nostalgia's own classic maps are built from. Releases leave it out |
+| `etmain/` | Maps for Wolfenstein: Enemy Territory, each one `.pk3`. They have releases of their own |
+| `sources/` | The code Nostalgia's own classic maps and its Enemy Territory map are built from. Releases leave it out |
 | `maps.json` | Each map's game mode, makers, source, bot graph author and files |
 
 A map's file that the game already has is left out of the pack, so servers and players use the game's own. The
@@ -84,10 +85,22 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 
 Creatures walk a fixed way on them, so they have no bot graphs: Tower Defence has no bots.
 
+### Wolfenstein: Enemy Territory
+
+| Map | Made by | Source |
+|---|---|---|
+| `siauliai` | Nostalgia; cars, kiosks and mast by 12 authors | [sources](sources/et-siauliai) |
+
+To play it on any Enemy Territory server, put [siauliai.pk3](etmain/siauliai.pk3) in the server's `etmain` folder and start the map with `map siauliai`.
+Players need the file too: the server can send it, or they put it in their own `etmain` folder.
+
 ## Releases
 
 Pushing a `v*` tag builds `frag16-maps-<version>.tar.gz` (`cstrike/`, `graphs/` and `maps.json`) the same way every
 time, and attaches it and its SHA-256 to the tag's release. Nostalgia pins a release by that SHA-256.
+
+The Enemy Territory maps come out apart from those: pushing an `et-v*` tag attaches each `.pk3` in `etmain/` and its SHA-256 to
+that tag's release.
 
 ## Credits and licences
 

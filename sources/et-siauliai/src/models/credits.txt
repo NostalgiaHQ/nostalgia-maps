@@ -1,0 +1,25 @@
+siauliai - a map for Wolfenstein: Enemy Territory
+By Nostalgia, 2027. https://github.com/NostalgiaHQ/nostalgia-maps
+
+Free to download, play, host and pass on, unchanged and free of charge. Changing or selling it needs Nostalgia's
+permission. It runs only with the full game. The models and the map data named below keep their own licences.
+
+Streets and outlines: (c) OpenStreetMap contributors, ODbL, openstreetmap.org/copyright
+Ground heights: Terrain Tiles on AWS (Mapzen and its sources)
+
+3D models, changed by us (fewer triangles, new scale and pictures), all under CC BY 4.0, creativecommons.org/licenses/by/4.0
+  "VAZ 2101" by Javkal, https://sketchfab.com/3d-models/vaz-2101-95d34f63b5b14e2197fd41383776e031
+  "ZAZ-1105 "Dana" FreeLowPoly" by sMoKi, https://sketchfab.com/3d-models/zaz-1105-dana-freelowpoly-74cc5d3c2c7c42d18dc45dafd65cf666
+  "Gaz 24" by Sergey Egelsky, https://sketchfab.com/3d-models/gaz-24-8492f930a3b64b52a24b7c4dff9f7b4f
+  "Moskvitch (low poly)" by pinokio21, https://sketchfab.com/3d-models/moskvitch-low-poly-34d6c2c308d24d6c849b1ce604dba409
+  "Vaz 2199 / Ваз 2199" by Yo.Ri, https://sketchfab.com/3d-models/vaz-2199-2199-a205332373bc4610a3d3487f731c0e13
+  "Generic 80s european car" by Henry VIII, https://sketchfab.com/3d-models/generic-80s-european-car-af108d4773df4722a62420f65dd5b8fe
+  "Uaz 452" by Sergey Egelsky, https://sketchfab.com/3d-models/uaz-452-4f45aa2e9180437b9687b3d567069ca9
+  "RAF Taxi Van low-poly" by Libau Media, https://sketchfab.com/3d-models/raf-taxi-van-low-poly-fa7d006173df4c3fbe0bfd1fc514bfaa
+  "Paz Bus" by Yo.Ri, https://sketchfab.com/3d-models/paz-bus-f895bb31d5d244f6828608f438189993
+  "destroyed Bus 01" by o0ozexo0o, https://sketchfab.com/3d-models/destroyed-bus-01-fdf39ca893a64368af45f82a6b6d68a4
+  "Simple 90's Kiosk" by Vagabondare, https://sketchfab.com/3d-models/simple-90s-kiosk-a04e69a838054f7cb39a635943ab9b0d
+  "Rusty Kiosk 01" by randombug, https://sketchfab.com/3d-models/rusty-kiosk-01-882bfc1b677f48eb82d6dc9f7516c299
+  "Portuguese kiosk" by ineesgoncalvees, https://sketchfab.com/3d-models/portuguese-kiosk-14e69be7554e4f74a14086ad06250c3b
+  "Radio tower" by Gunnar Correa, https://sketchfab.com/3d-models/radio-tower-b179114c6b104b0a86fed9c88795b6eb
+  "Simple Bus Stop" by Vagabondare, https://sketchfab.com/3d-models/simple-bus-stop-ac13a4bade94409fa688f1c4185f126d
