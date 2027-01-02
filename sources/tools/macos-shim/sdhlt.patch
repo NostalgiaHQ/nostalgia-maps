@@ -1,0 +1,62 @@
+diff --git a/src/sdhlt/sdHLCSG/textures.cpp b/src/sdhlt/sdHLCSG/textures.cpp
+index acd7607..e86b8da 100644
+--- a/src/sdhlt/sdHLCSG/textures.cpp
++++ b/src/sdhlt/sdHLCSG/textures.cpp
+@@ -329,7 +329,7 @@ bool            TEX_InitFromWad()
+                 const std::string& texName = std::get<0>(texture);
+                 char* szWadFileName = std::get<1>(texture);
+                 int texLumps = std::get<2>(texture);
+-                Log("[%s] %s (%d)\n", szWadFileName, texName, texLumps);
++                Log("[%s] %s (%d)\n", szWadFileName, texName.c_str(), texLumps);
+             }
+             Log("---------------------------------\n\n");
+ 		}
+@@ -347,7 +347,7 @@ bool            TEX_InitFromWad()
+                     const std::string& texName = std::get<0>(texture);
+                     char* szWadFileName = std::get<1>(texture);
+                     int texBytes = std::get<2>(texture);
+-                    Log("[%s] %s (%d bytes)\n", szWadFileName, texName, texBytes);
++                    Log("[%s] %s (%d bytes)\n", szWadFileName, texName.c_str(), texBytes);
+                 }
+             }
+             Log("----------------------------------------------------\n");
+diff --git a/src/sdhlt/sdHLRAD/compress.h b/src/sdhlt/sdHLRAD/compress.h
+index f7e03d5..7260efd 100644
+--- a/src/sdhlt/sdHLRAD/compress.h
++++ b/src/sdhlt/sdHLRAD/compress.h
+@@ -39,19 +39,19 @@ extern const size_t vector_size[];
+ inline unsigned int bitget
+ 	(unsigned int i, unsigned int start, unsigned int end)
+ {
+-	return (i & ~(~0u << end)) >> start;
++	return shimRight(i & ~shimLeft(~0u, end), start);
+ }
+ 
+ inline unsigned int bitput
+ 	(unsigned int i, unsigned int start, unsigned int end)
+ {
+-	return i << start;
++	return shimLeft(i, start);
+ }
+ 
+ inline unsigned int bitclr
+ 	(unsigned int i, unsigned int start, unsigned int end)
+ {
+-	return i & (~(~0u << start) | (~0u << end));
++	return i & (~shimLeft(~0u, start) | shimLeft(~0u, end));
+ }
+ 
+ inline unsigned int float_iswrong
+@@ -192,9 +192,9 @@ inline void vector_compress
+ 		{
+ 			max = *p1>*p2? (*p1>*p3? *p1: *p3): (*p2>*p3? *p2: *p3);
+ 			max = float_istoobig (max)? 0x7F : float_istoosmall (max)? 0x60 : bitget (max, 23, 31);
+-			i1 = float_istoobig (*p1)? ~0u : (bitget (*p1, 0, 23) | bitput (1, 23, 24)) >> (1 + max - bitget (*p1, 23, 31));
+-			i2 = float_istoobig (*p2)? ~0u : (bitget (*p2, 0, 23) | bitput (1, 23, 24)) >> (1 + max - bitget (*p2, 23, 31));
+-			i3 = float_istoobig (*p3)? ~0u : (bitget (*p3, 0, 23) | bitput (1, 23, 24)) >> (1 + max - bitget (*p3, 23, 31));
++			i1 = float_istoobig (*p1)? ~0u : shimRight(bitget (*p1, 0, 23) | bitput (1, 23, 24), 1 + max - bitget (*p1, 23, 31));
++			i2 = float_istoobig (*p2)? ~0u : shimRight(bitget (*p2, 0, 23) | bitput (1, 23, 24), 1 + max - bitget (*p2, 23, 31));
++			i3 = float_istoobig (*p3)? ~0u : shimRight(bitget (*p3, 0, 23) | bitput (1, 23, 24), 1 + max - bitget (*p3, 23, 31));
+ 		}
+ 		if (t == VECTOR32)
+ 			m[0] = 0

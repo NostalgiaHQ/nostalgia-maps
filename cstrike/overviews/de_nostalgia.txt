@@ -1,0 +1,12 @@
+global
+{
+	ZOOM	1.412
+	ORIGIN	0	-175	236
+	ROTATED	1
+}
+
+layer
+{
+	IMAGE	"overviews/de_nostalgia.bmp"
+	HEIGHT	236
+}

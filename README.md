@@ -2,7 +2,7 @@
 
 Maps for Counter-Strike 1.6 that [Nostalgia](https://nostalgia-games-server.download) servers offer beside the maps the game comes
 with: community maps, with the files each needs and a [YaPB](https://github.com/yapb/yapb) bot graph for each, and
-Nostalgia's own Tower Defence maps. Nostalgia's
+Nostalgia's own maps. Nostalgia's
 desktop apps and its Docker image ship a release of this pack: a server finds the maps in its map lists, its rotation
 and the in-game admin menu. Zombie Plague's `zm_` maps show only on Zombie servers, GunGame's `gg_` maps only on
 GunGame servers, and the `td_` maps only on Tower Defence servers, which play no others. Some maps every server offers also suit a mode, so its servers list them first, after its own maps:
@@ -14,6 +14,7 @@ GunGame servers, and the `td_` maps only on Tower Defence servers, which play no
 |---|---|
 | `cstrike/` | The maps and their files (WADs, models, sounds, skies, overviews), laid out as in the game folder |
 | `graphs/` | YaPB's graph of each map that has one, as `<map>.graph` |
+| `sources/` | The code Nostalgia's own classic maps are built from. Releases leave it out |
 | `maps.json` | Each map's game mode, makers, source, bot graph author and files |
 
 A map's file that the game already has is left out of the pack, so servers and players use the game's own. The
@@ -26,6 +27,7 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | Map | Made by | Source | Bot graph by |
 |---|---|---|---|
 | `aim_map` | Filip "tntman" Orrby, Johan "w00d" Bjarnle | [GameBanana](https://gamebanana.com/mods/82314) | `[POD]Tassadarmaster` |
+| `aim_siauliai` | Nostalgia | [sources](sources) | Nostalgia, with YaPB's analyzer |
 | `awp_india` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/awp_india) | `$_Vladislav` |
 | `cs_deathmatch` | unknown | [download-cs.net](https://download-cs.net/) | `SoUlFaThEr` |
 | `cs_mansion` | unknown | [varq.net](https://varq.net/en/maps/counter-strike-1.6/cs_mansion) | `$_Vladislav` |
@@ -42,8 +44,10 @@ WADs only `csgo_mirage` uses hold just the textures it draws, and files no map l
 | `de_dust2_extra` | pesim1st | [GameBanana](https://gamebanana.com/mods/524963) | Nostalgia, with YaPB's analyzer |
 | `de_dust2_xmas` | xPaw | [GameBanana](https://gamebanana.com/mods/83799) | `ANTICHRISTUS REX` |
 | `de_mirage` | BubkeZ | [GameBanana](https://gamebanana.com/mods/84487) | `fixes by validslav overitab` |
+| `de_nostalgia` | Nostalgia | [sources](sources) | Nostalgia, with YaPB's analyzer |
 | `de_overpass` | Tatu Eugen | [smash-cs.ru](https://smash-cs.ru/) | `Mikibenjoj` |
 | `de_pripyat` | -SpawN- (Polikarpov Anton) | [cs-mapper.clan.su](http://cs-mapper.clan.su/) | `Sacripan __@_Y` |
+| `de_siauliai` | Nostalgia | [sources](sources) | Nostalgia, with YaPB's analyzer |
 | `de_westwood` | Cc_NIPPER | [GameBanana](https://gamebanana.com/mods/85382) | `Overitab` |
 | `ffa_mongs` | MaMuS; MON community (2023-2025 edition) | [MON](https://mon.gs) | unknown |
 | `fy_iceworld` | Fantasy | [GameBanana](https://gamebanana.com/mods/86288) | `Overitab` |
@@ -99,6 +103,10 @@ four photographs of Šiauliai from Wikimedia Commons, straightened, recoloured a
   Timofejev, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
 - [2010 07 26ŠiauliaiGaidys](https://commons.wikimedia.org/wiki/File:2010_07_26%C5%A0iauliaiGaidys.JPG) and [2010 07
   26ŠiauliaiNykštukai4](https://commons.wikimedia.org/wiki/File:2010_07_26%C5%A0iauliaiNyk%C5%A1tukai4.JPG) by Lazdynas, public domain
+
+`de_nostalgia`, `de_siauliai` and `aim_siauliai` are Nostalgia's own work too, with their own textures and skies. The
+streets of the two Šiauliai maps follow the plan of the city: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL. Photographs of
+the places were looked at and not copied; [sources/README.md](sources/README.md) names them.
 
 The bot graphs from [YaPB's graph database](https://github.com/yapb/graph) are licensed under [CC BY-SA
 4.0](https://creativecommons.org/licenses/by-sa/4.0/); they are unchanged, with authors named above and inside the

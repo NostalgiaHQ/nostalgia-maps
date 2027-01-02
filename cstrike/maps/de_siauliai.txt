@@ -1,0 +1,7 @@
+de_siauliai - Siauliai, Lithuania
+
+Terrorists: bomb the cathedral (A) or the clock with the rooster on the boulevard (B).
+Counter-Terrorists: keep the bomb away from both.
+
+The square and the college lead to A. The boulevard, the shopping passage and the yards lead to B.
+The yards join everything in the middle. The terrace of the Photography Museum looks down on B.
